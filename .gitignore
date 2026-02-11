@@ -1,0 +1,25 @@
+node_modules
+
+/.cache
+/build
+/public/build
+.env
+
+# Database
+/data/*.db
+/data/*.db-wal
+/data/*.db-shm
+
+# Editor
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
